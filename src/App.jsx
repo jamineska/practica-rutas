@@ -32,6 +32,7 @@ export const App = () => {
         {/* === ZONA PÚBLICA === */}
         <Route element={<PublicLayout />}>
           <Route index element={<HomePage />} />
+          <Route path="index" element={<Navigate to="/" replace />} />
           <Route path="login" element={<LoginPage />} />
           
 
